@@ -4,9 +4,11 @@ El objetivo de desarrollar nuevas habilidades en el desarrollo de software colab
 
 ## Roles
 **Arquitecto**
+
 Diego Vinicio Riofrío Vasconez, su función será coordinar y supervisar la modificación del mismo a través de tickets y la wiki.
 
 **Programadores**
+
 Su función será realizar las tareas que les sean asignadas en un tiempo estimado dado.
 
 Los desarrolladores del proyecto son:
