@@ -1,6 +1,6 @@
 ## Point
 
-  **public boolean equals(Point point)**
+  **public boolean isEquals(Point point)**
 
 ***
 Se pide:
