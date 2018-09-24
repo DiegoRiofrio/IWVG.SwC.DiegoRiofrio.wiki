@@ -32,7 +32,7 @@ El proyecto consta de cuatro clases:
 
 **Fraction**, maneja fracciones matemáticas.
 
-##Mejoras propuestas##
+## Mejoras propuestas
 
 * [DecimalCollection](https://github.com/DiegoRiofrio/IWVG.SwC.DiegoRiofrio/wiki/DecimalCollection)
 * [Fraction](https://github.com/DiegoRiofrio/IWVG.SwC.DiegoRiofrio/wiki/Fraction)
