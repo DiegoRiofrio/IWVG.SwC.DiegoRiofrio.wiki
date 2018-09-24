@@ -32,41 +32,8 @@ El proyecto consta de cuatro clases:
 
 **Fraction**, maneja fracciones matemáticas.
 
-## Point
 
-  public boolean equals(Point point)
-
-Determina si dos puntos son iguales o no. Un punto será considerado igual a otro cuando coincidan sus coordenadas x e y, respectivamente.
-
-Devuelve true si son iguales y false si no lo son.
-
-## User
-
-  public String toUpperCase()
-
-Convierte todos los caracteres del nombre de un usuario a mayúsculas y lo devuelve como cadena.
-
-## Decimal Collection
-
-  public double multiply()
-
-Multiplica todos los valores de la colección y devuelve el resultado como un double.
-
-## Fraction
-
-  public boolean isProperFraction()
-
-Comprueba si una fracción es propia, consideramos una función propia cuando su numerador es menor que su denominador.
-Devuelve true si la fracción es propia y false si no lo es.
-
-  public Fraction multiply(Fraction fraction)
-
-Multiplica dos fracciones, producto de numeradores entre producto de denominadores.
-
-Devuelve la fracción resultante de la multiplicación.
-
-  public Fraction division(Fraction fraction)
-
-Divide dos fracciones, producto de extremos entre producto de medios.
-
-Devuelve la fracción resultante de la división.
+* [DecimalCollection](https://github.com/DiegoRiofrio/IWVG.SwC.DiegoRiofrio/wiki/DecimalCollection)
+* [Fraction](https://github.com/DiegoRiofrio/IWVG.SwC.DiegoRiofrio/wiki/Fraction)
+* [Point](https://github.com/DiegoRiofrio/IWVG.SwC.DiegoRiofrio/wiki/Point)
+* [User](https://github.com/DiegoRiofrio/IWVG.SwC.DiegoRiofrio/wiki/User)
